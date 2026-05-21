@@ -1,2 +1,6 @@
 openai
 dotenv
+langgraph
+langchain
+langchain_openai
+mcp
